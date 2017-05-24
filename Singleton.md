@@ -1,4 +1,4 @@
-# Singleton whith lazy iniatilization and thread-safe
+## Singleton whith lazy iniatilization and thread-safe
 ```java
 public class Singleton { 
   private Singleton() {}
@@ -12,7 +12,7 @@ public class Singleton {
   }
 }
 ```
-# Singleton using Enum
+## Singleton using Enum
 
 ```java
 public enum SimpleSingleton {
