@@ -1,7 +1,5 @@
 # Singleton whith lazy iniatilization and thread-safe
-``````````
-
-
+```java
 public class Singleton { 
  
   /**
@@ -28,6 +26,4 @@ public class Singleton {
     return Contenitore.ISTANZA;
   }
 }
-
-
-``````````
+```
