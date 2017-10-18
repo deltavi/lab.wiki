@@ -62,8 +62,7 @@ var scopes = getScopes($rootScope, '$id');
 ```
 
 
-#
-Add script to page
+## Add script to page
 ``` js
 function addScript() {
   var script = document.createElement("script");
