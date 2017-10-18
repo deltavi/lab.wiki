@@ -30,3 +30,33 @@ function getScopes(root) {
 
 var scopes = getScopes($rootScope);
 ```
+
+## Get all AngularJs scopes filtered
+```js  
+function getScopes(root, filter) {
+    var scopes = [];
+
+    function visit(scope) {
+        if (filter) {
+            var keys = Object.keys(scope);
+            if (keys.indexOf(filter) >= 0) {
+                scopes.push(scope);
+            }
+        } else {
+            scopes.push(scope);
+        }
+    }
+    function traverse(scope) {
+        visit(scope);
+        if (scope.$$nextSibling)
+            traverse(scope.$$nextSibling);
+        if (scope.$$childHead)
+            traverse(scope.$$childHead);
+    }
+
+    traverse(root);
+    return scopes;
+}
+
+var scopes = getScopes($rootScope, '$id');
+```
