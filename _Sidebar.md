@@ -3,4 +3,4 @@
 * [Visitor](Visitor)
 
 **Javascript**
-* [Snippets](Snippets)
+* [Snippets](Javascript-Snippets)
