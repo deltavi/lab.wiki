@@ -60,3 +60,16 @@ function getScopes(root, filter) {
 
 var scopes = getScopes($rootScope, '$id');
 ```
+
+
+#
+Add script to page
+``` js
+function addScript() {
+  var script = document.createElement("script");
+  // Add script content
+  script.innerHTML = 'console.info("$rootScope", angular.element(document.body).injector().get("$rootScope"));';
+  // Append
+  document.head.appendChild(script);
+}
+```
