@@ -61,6 +61,13 @@ function getScopes(root, filter) {
 var scopes = getScopes($rootScope, '$id');
 ```
 
+## Retrieving AngularJs scopes from the DOM.
+
+**To examine the scope in the debugger:**
+* Right click on the element of interest in your browser and select 'inspect element'. You should see the browser debugger with the element you clicked on highlighted.
+* The debugger allows you to access the currently selected element in the console as $0 variable.
+* To retrieve the associated scope in console execute: angular.element($0).scope()
+
 
 ## Add script to page
 ``` js
